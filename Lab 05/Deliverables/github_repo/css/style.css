@@ -1,7 +1,7 @@
 /* local font imports */
 @font-face {
     font-family: "Great Vibes";
-    src: url("fonts/Great_Vibes/GreatVibes-Regular.ttf") format("truetype");
+    src: url("../fonts/Great_Vibes/GreatVibes-Regular.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -9,7 +9,7 @@
 
 @font-face {
     font-family: "Bobby Jones";
-    src: url("fonts/Bobby Jones/Bobby\ Jones\ Soft.otf") format("truetype");
+    src: url("../fonts/Bobby Jones/Bobby\ Jones\ Soft.otf") format("truetype");
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -17,7 +17,7 @@
 
 @font-face {
     font-family: "Gagalin";
-    src: url("fonts/Gagalin-Regular.otf") format("truetype");
+    src: url("../fonts/Gagalin-Regular.otf") format("truetype");
     font-weight: normal;
     font-style: normal;
     font-display: swap;
