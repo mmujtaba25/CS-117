@@ -1,25 +1,114 @@
-* {
-    padding: 0;
-    margin: 0;
+/* local font imports */
+@font-face {
+    font-family: "Great Vibes";
+    src: url("fonts/Great_Vibes/GreatVibes-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
 
-section {
+@font-face {
+    font-family: "Bobby Jones";
+    src: url("fonts/Bobby Jones/Bobby\ Jones\ Soft.otf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Gagalin";
+    src: url("fonts/Gagalin-Regular.otf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e63946;
+}
+
+.background-layer {
     width: 100vw;
     height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    z-index: -1;
 }
 
-.center {
+.top-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.center-layer {
+    width: 100vw;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    width: 100%;
-    height: 100%;
     align-items: center;
+    position: fixed;
+    z-index: 0;
     text-align: center;
+    color: white;
 }
 
-#landing-text {
-    margin: 100px;
-    margin-top: 20px;
-    font-size: larger;
+.center-layer .title {
+    font-family: "Great Vibes";
+    font-size: 4rem;
+}
+
+.center-layer .subtitle {
+    font-family: "Bobby Jones";
+    font-size: 1.5rem;
+    padding: 1rem 10rem;
+    text-align: left;
+}
+
+.happy-birthday {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.happy-birthday .celebrate {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    width: 50vw;
+    height: 50vh;
+}
+
+.happy-birthday .celebrate .bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.happy-birthday .celebrate .text {
+    position: relative;
+    z-index: 1;
+    font-family: "Gagalin";
+    font-size: 2rem;
+    font-weight: bold;
+    bottom: 20px;
 }
