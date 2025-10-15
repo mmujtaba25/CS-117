@@ -47,3 +47,6 @@ output/
 
 # macos
 .DS_Store
+
+# builds
+build/
